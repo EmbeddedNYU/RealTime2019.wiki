@@ -1,4 +1,5 @@
 Welcome to the RealTime2019 wiki!
+Here you will find reference material and code demonstrations for the course
 
 Professor : [Matthew Campisi](https://engineering.nyu.edu/faculty/matthew-campisi)
 
