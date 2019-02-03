@@ -1,2 +1,1 @@
-ARM datasheet:
-[Link Text](full-URL-of-wiki-page)
+[Free-scale CPU Reference manual](https://www.nxp.com/docs/en/reference-manual/K20P64M72SF1RM.pdf)
