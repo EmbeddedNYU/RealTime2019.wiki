@@ -7,6 +7,4 @@ TA contact:  Ying Zhu - yjz210@nyu.edu
 
 Karl Gharbi - kg1454@nyu.edu
 
-Monica Ovalekar - mso269@nyu.edu 
-
 Clay M Smith - clay@nyu.edu
