@@ -8,3 +8,5 @@ TA contact:  Ying Zhu - yjz210@nyu.edu
 Karl Gharbi - kg1454@nyu.edu
 
 Clay M Smith - clay@nyu.edu
+
+Girish Palteru - gp1492@nyu.edu
